@@ -3,7 +3,33 @@
     padding: 0;
 }
 
-#page{
-    background-image: url(assets/baixados.webp);
-    background-size: cover;
+:root{
+    font-family: "Poppins", sans-serif;;
 }
+
+header{
+    margin-bottom: 24px;
+}
+
+
+
+body{
+     background-image: url(assets/baixados.webp);
+    background-size: cover;
+    filter: blur();
+}
+
+#page{
+    box-sizing: border-box;
+    width: 800px;
+    padding: 24px;
+    background-color: #f5f4f2;
+    border-radius: 24px;
+    margin: 48px auto 28px;
+}
+
+img{
+    width: 600px;
+    border-radius: 10px;
+}
+
